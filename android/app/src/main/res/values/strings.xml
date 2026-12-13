@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revolut Transfer</string>
+
+    <string name="app_title">REVOLUT TRANSFER</string>
+    <string name="splash_subtitle">DUAL RELAY LINK</string>
+    <string name="loading">LOADING</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_phase_lock">PHASE LOCK</string>
+    <string name="cta_clear">CLEAR</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_confirm">CONFIRM</string>
+    <string name="cta_cancel">CANCEL</string>
+
+    <string name="route_rules">RULES</string>
+    <string name="route_settings">SETTINGS</string>
+
+    <string name="hero_caption">RELAY LINK</string>
+    <string name="level_pill">LEVEL %1$02d</string>
+    <string name="menu_empty">NO RELAY LOGGED YET - OPEN THE FIRST LINK</string>
+    <string name="last_run">LAST RUN - %1$s - %2$s</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_links">LINKS</string>
+    <string name="stat_runs">RUNS</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_locked">LOCKED</string>
+    <string name="stat_charge">CHARGE</string>
+    <string name="stat_beats">BEATS</string>
+    <string name="ratio">%1$d/%2$d</string>
+
+    <string name="panel_alpha">ALPHA</string>
+    <string name="panel_beta">BETA</string>
+    <string name="bridge_caption">RELAY LINK - SAME INDEX ONLY</string>
+    <string name="preview_caption">NEXT BEAT LABELS</string>
+    <string name="beat_status">BEAT %1$02d / LEVEL %2$02d</string>
+    <string name="moves_label">MOVES %1$d</string>
+    <string name="integrity">INTEGRITY</string>
+    <string name="commit_caption">COMMIT BEAT</string>
+    <string name="game_hint">TAP A TOKEN, THEN TAP A LIT SOCKET - ONE PASS PER PANEL PER BEAT</string>
+
+    <string name="socket_state_empty">Empty socket</string>
+    <string name="socket_state_holding">Holding a signal token</string>
+    <string name="socket_state_selected">Token selected</string>
+    <string name="socket_state_target">Legal target</string>
+    <string name="socket_state_staged">Pass staged</string>
+    <string name="socket_state_locked">Signal delivered</string>
+
+    <string name="verdict_complete">LINK COMPLETE</string>
+    <string name="verdict_lost">SIGNAL LOST</string>
+    <string name="verdict_moves">OUT OF MOVES</string>
+    <string name="new_best">NEW BEST LINK</string>
+    <string name="gameover_empty">NO SIGNAL REACHED ITS STATION</string>
+
+    <string name="rules_title">RELAY RULES</string>
+    <string name="rules_card_link_title">THE LINK</string>
+    <string name="rules_card_link_body">Two panels run on one clock. Each panel may pass ONE token per beat, and GO resolves both at once.</string>
+    <string name="rules_card_pass_title">THE PASS</string>
+    <string name="rules_card_pass_body">Tap a token, then tap a lit socket: left, right, or the mirrored socket on the other panel.</string>
+    <string name="rules_card_pass_strict">Strict relay is on: tap a token, then tap a lit socket to its left or right on the same panel only.</string>
+    <string name="rules_card_twist_title">THE TWIST</string>
+    <string name="rules_card_twist_body">Every pass rotates the labels of the two neighbouring sockets and of the mirrored socket. Read the NEXT BEAT strip, not the live one.</string>
+    <string name="rules_legend_title">STATION LEGEND</string>
+
+    <string name="code_vector">VECTOR</string>
+    <string name="code_prism">PRISM</string>
+    <string name="code_helix">HELIX</string>
+    <string name="code_quanta">QUANTA</string>
+    <string name="code_nexus">NEXUS</string>
+
+    <string name="settings_title">RELAY SETTINGS</string>
+    <string name="setting_preview">PREVIEW LABELS</string>
+    <string name="setting_preview_hint">SHOW THE NEXT BEAT STRIP - OFF SCORES 1.25x</string>
+    <string name="setting_speed">BEAT SPEED</string>
+    <string name="setting_speed_hint">HOW FAST A BEAT RESOLVES</string>
+    <string name="setting_glow">REDUCE GLOW</string>
+    <string name="setting_glow_hint">HOLD LOOPING DECOR AT A STEADY VALUE</string>
+    <string name="setting_strict">STRICT RELAY</string>
+    <string name="setting_strict_hint">NO CROSS PANEL PASS - PLUS 4 MOVES, SCORES 1.4x</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_reset_hint">CLEAR BEST SCORE, LEVEL AND COUNTERS</string>
+    <string name="speed_calm">CALM</string>
+    <string name="speed_standard">STANDARD</string>
+    <string name="speed_swift">SWIFT</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="confirm_reset_title">CLEAR ALL RELAY DATA?</string>
+    <string name="confirm_reset_body">Best score, unlocked level and lifetime counters are erased. This cannot be undone.</string>
+    <string name="pause_title">RELAY HELD</string>
+    <string name="pause_body">The clock is suspended. Resume the link or step back to the hub.</string>
+
+    <string name="cd_emblem">Relay emblem</string>
+    <string name="cd_relay_hub">Relay hub</string>
+    <string name="cd_pause">Pause relay</string>
+    <string name="cd_socket">Panel %1$s socket %2$d, station %3$s</string>
+</resources>
